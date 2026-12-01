@@ -1,0 +1,18 @@
+<?xml version="1.1" ?>
+<settings>
+    <global>
+        <bg_alpha>180</bg_alpha>
+        <compact>false</compact>
+        <pos>
+            <x>20</x>
+            <y>200</y>
+        </pos>
+        <visible>true</visible>
+    </global>
+    <ashbel>
+        <pos>
+            <x>1350</x>
+            <y>993</y>
+        </pos>
+    </ashbel>
+</settings>
